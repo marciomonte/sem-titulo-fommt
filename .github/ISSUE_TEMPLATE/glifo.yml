@@ -1,0 +1,33 @@
+name: Problema num glifo
+description: Um caractere está torto, desalinhado ou fora do padrão
+title: "[glifo] "
+labels: ["glifo"]
+body:
+  - type: input
+    id: glyph
+    attributes:
+      label: Caractere
+      description: O caractere (ou o código Unicode, como U+00E9)
+      placeholder: tk("é · U+00E9")
+    validations:
+      required: true
+  - type: dropdown
+    id: style
+    attributes:
+      label: Estilo
+      options:
+        - Regular (400)
+    validations:
+      required: true
+  - type: input
+    id: size
+    attributes:
+      label: Corpo e onde aparece
+      placeholder: tk("Texto de 14 px no navegador, título de 48 pt no Figma…")
+  - type: textarea
+    id: what
+    attributes:
+      label: O que está errado
+      description: Descreva o que você vê e o que esperava. Anexe uma captura (arraste a imagem aqui).
+    validations:
+      required: true

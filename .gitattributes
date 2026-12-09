@@ -1,0 +1,12 @@
+# Fontes e imagens são binários: o git não tenta mesclar nem mostrar diferença de texto.
+*.woff2 binary
+*.woff binary
+*.ttf binary
+*.otf binary
+*.png binary
+# O fluxo do fommt é gerado: o GitHub não o conta como código nem mostra a diferença inteira.
+fommt.json linguist-generated=true -diff
+documentation/specimen/*.svg linguist-generated=true
+*.md text eol=lf
+*.svg text eol=lf
+*.html text eol=lf

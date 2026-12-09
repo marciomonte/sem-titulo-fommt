@@ -1,0 +1,18 @@
+name: Pedido de glifo
+description: Falta uma letra, um símbolo ou um idioma
+title: "[pedido] "
+labels: ["pedido"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: O que falta
+      description: Os caracteres (ou o idioma) que você precisa.
+      placeholder: "Vietnamita: ạ ả ấ ầ ẩ…"
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: Para que uso
+      description: Contexto ajuda a decidir a prioridade (livro, interface, identidade visual…).
